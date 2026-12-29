@@ -1,0 +1,12 @@
+Research-VOSR
+
+This repository includes code adapted from the following projects.
+
+1. VOSR (https://github.com/cswry/VOSR), Apache License 2.0
+   Adapted in Scripts/src/model/. The model construction, condition building,
+   sampling and color correction follow the official inference scripts
+   (inference_vosr.py, inference_vosr_onestep.py) and call their modules at run time.
+   The official repository itself is not included; Scripts/README.md explains how to clone it.
+
+2. DINOv2 (https://github.com/facebookresearch/dinov2), Apache License 2.0
+   Its weights are downloaded by Scripts/download.py and are not included.

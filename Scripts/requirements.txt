@@ -1,0 +1,14 @@
+# torch と torchvision は CUDA 13.0 用のホイールを使う
+--extra-index-url https://download.pytorch.org/whl/cu130
+torch==2.14.1
+torchvision==0.29.1
+numpy==2.4.6
+pillow==13.0.0
+scikit-image==0.25.2
+matplotlib==3.10.0
+diffusers==0.35.0
+einops==0.8.0
+timm==1.0.11
+fairscale==0.4.13
+safetensors==0.8.0
+huggingface_hub==1.33.0
